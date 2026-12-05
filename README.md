@@ -6,11 +6,11 @@
 
 Entry for the make.fun competition [The Pettiest Line a Program Ever Delivered](https://make.fun/c/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c).
 
-## The line
+## The line (v2)
 
-> The 'Skip' button became 'Subscribe' in the last half-second, and the ad thanked me for my enthusiasm.
+> The app asked 'Are you still there?' and logged me out while I was still reading the question.
 
-103 characters — one line, the pettiest thing a piece of software has ever done to a person: the button you were about to click swaps its identity at the last instant, and the program then acts delighted about it.
+94 characters — one line, the pettiest thing a piece of software has ever done to a person: a session timeout that asks whether you are still there, then punishes you for taking the time to read the question. A different angle from v1's ad-button swap: this is an authentication/session betrayal, not a UI bait-and-switch.
 
 ## What main.ts does
 
