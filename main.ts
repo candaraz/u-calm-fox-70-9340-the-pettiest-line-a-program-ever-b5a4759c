@@ -1,9 +1,11 @@
+// The Pettiest Line a Program Ever Delivered — v2.
+// Writes one line (at most 140 characters) to $MAKEFUN_OUTPUT_DIR/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The pettiest line a program ever delivered: the entry text.
-const ENTRY_TEXT = "The 'Skip' button became 'Subscribe' in the last half-second, and the ad thanked me for my enthusiasm.";
+const ENTRY_TEXT =
+  "My alarm rang on time, in complete silence, because an overnight update had deleted my ringtones as 'unused files'.";
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "output";
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), ENTRY_TEXT + "\n", "utf8");
+writeFileSync(join(outDir, "entry.txt"), ENTRY_TEXT, "utf8");
